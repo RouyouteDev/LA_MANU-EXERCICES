@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Démo simple — Formulaire pas à pas</title>
+		<link rel="stylesheet" href="./assets/css/style.css" />
+		<script src="./assets/js/script.js" defer></script>
+	</head>
+	<body>
+		<div class="card">
+			<h1>Inscription rapide</h1>
+
+			<div class="stepper" id="stepper">
+				<div class="step-item active" data-step="1">
+					<span class="step-circle">1</span>
+					<span class="step-label">Compte</span>
+				</div>
+				<div class="step-item" data-step="2">
+					<span class="step-circle">2</span>
+					<span class="step-label">Validation</span>
+				</div>
+			</div>
+
+			<form id="simpleForm" novalidate>
+				<!-- ÉTAPE 1 -->
+				<div class="step-panel active" data-step="1">
+					<div class="field">
+						<label for="email">Email *</label>
+						<input
+							type="email"
+							id="email"
+							name="email"
+							placeholder="camille@exemple.fr"
+						/>
+						<div class="error-msg" id="err-email"></div>
+					</div>
+
+					<div class="field">
+						<label for="password">Mot de passe (min. 6 caractères) *</label>
+						<input type="password" id="password" name="password" />
+						<div class="error-msg" id="err-password"></div>
+					</div>
+
+					<div class="actions">
+						<button type="button" class="btn btn-primary next-button">
+							Suivant
+						</button>
+					</div>
+				</div>
+
+				<!-- ÉTAPE 2 -->
+				<div class="step-panel" data-step="2">
+					<div id="serverError" class="alert-error hidden"></div>
+
+					<div class="summary-box" id="summaryBox"></div>
+
+					<div class="field">
+						<label class="checkbox-label">
+							<input type="checkbox" id="cgu" name="cgu" />
+							J'accepte les CGU *
+						</label>
+						<div class="error-msg" id="err-cgu"></div>
+					</div>
+
+					<div class="actions">
+						<button type="button" class="btn btn-secondary prev-button">
+							Précédent
+						</button>
+						<button type="submit" class="btn btn-primary">Valider</button>
+					</div>
+				</div>
+			</form>
+
+			<div id="successScreen" class="alert-success hidden">
+				<h2>Inscription réussie !</h2>
+			</div>
+		</div>
+	</body>
+</html>
