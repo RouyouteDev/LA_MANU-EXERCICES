@@ -7,7 +7,7 @@ function addToList(){
     let btn = document.createElement("button")
     btn.addEventListener("click", deleteToList);
     btn.textContent = 'Delete'
-    btn.classList.add(cpt)
+    btn.classList.add(`${cpt}`)
 
 
     let elt_li = document.createElement("li")
