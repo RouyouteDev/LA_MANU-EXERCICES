@@ -1,0 +1,12 @@
+html, body, .container, .row {
+    min-height: 100vh;
+}
+body {
+    background-color: #f1f1f1
+}
+
+.invalid{
+    border-bottom-color: red;
+    border-width: 3px;
+    border-bottom-style: solid;
+}
