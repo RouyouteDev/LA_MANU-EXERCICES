@@ -15,6 +15,7 @@ firstname.addEventListener("blur", (event) => {
     if (!nameRegex.test(value)){
         err = 1
         firstname.classList.add("invalid");
+        let elt = document.querySelector('.') 
         console.error(`[ERROR] test faux: char non supporte - nom: ${value}`);
     }
 
@@ -23,7 +24,6 @@ firstname.addEventListener("blur", (event) => {
         console.log(`[OK] test vrai - nom: ${value}`);
     }
 });
-
 
 lastname.addEventListener("blur", (event) => {
     const lastnameRegex = /^[A-Za-z]{2,}$/;

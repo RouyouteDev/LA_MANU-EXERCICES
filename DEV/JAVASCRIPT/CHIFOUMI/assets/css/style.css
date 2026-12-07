@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap");
+
+:root {
+    --bg: #F4F1EA;
+    --txt: #2B2B26;
+    --green-accent: #1F4D3A;
+    --green: #CFE3D8;
+    --border: #D9D4C7;
+    --red-card: #B3261E;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    padding: 1%;
+    background-color: var(--green);
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    nav ul{
+        display: flex;
+        li{
+            list-style: none;
+            margin: 1rem;
+        }
+    }
+}
+
+body{
+    background-color: var(--border);
+}
+
+main{
+    section{
+        color: var(--txt);
+        padding: 2rem;
+        margin: 5% 32.5%;
+        background-color: var(--green);
+
+        border-radius: 2rem;
+        border-style: solid;
+        border-color: var(--txt);
+        border-width: 2px;
+        .user-container{
+            display: flex;
+            margin: 5% 0;
+            padding: 3%;
+            color: var(--border);
+            border-radius: 60px;
+            border-top-left-radius: 0;
+            border-bottom-left-radius: 0;
+            margin-left: -7.5%;
+            background-color: var(--green-accent);
+            width: 65%;
+            align-items: center;
+            font-size: 1.2rem;
+            img{
+                border-radius: 100%;
+                border-style: solid;
+            }
+            .info-container{
+                margin-left: 5%;
+            }
+        }
+        input[type="checkbox"]{
+            padding: 10rem;
+        }
+    }
+}
+.valid{
+    color: green;
+}
+.invalid{
+    color: red;
+}
+p.pavatar{  
+    margin:5% 0;
+}
+img:hover{
+    filter: invert(20%);
+}
+button{
+    margin: 1rem 0;
+    padding: 0.5rem 1rem ;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 10px;
+    color: var(--bg);
+    background-color: var(--green-accent);
+    border-color: var(--txt);
+}
+.input-container{
+    display: flex;
+    flex-direction: column;
+    input{
+        padding: 1.5%;
+    }
+    body{
+        background-color: red;
+    }
+}
+
+body {
+    font-family: Inter, sans-serif; color: #2B2B26;
+}
+.container-button{
+    display: flex;
+    justify-content: space-around;
+    > button{
+        font-size: 1.3rem;
+        padding:1rem 2rem;
+        &:hover{
+            box-shadow: 4px 4px 4px black;
+        }
+    }
+}
+
+@media screen and (max-width: 700px){
+    main {
+        section {
+            margin: 10% 5%;
+            .user-container{
+                margin-left: -11%;
+            }
+        }
+    }
+}
