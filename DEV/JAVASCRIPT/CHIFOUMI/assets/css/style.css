@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gabarito:wght@400;500;700&display=swap");
 
 :root {
     --bg: #F4F1EA;
@@ -9,122 +9,230 @@
     --red-card: #B3261E;
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
-}
-
-header{
-    padding: 1%;
-    background-color: var(--green);
-    align-items: center;
-    display: flex;
-    justify-content: space-between;
-    nav ul{
-        display: flex;
-        li{
-            list-style: none;
-            margin: 1rem;
-        }
-    }
+    box-sizing: border-box;
 }
 
 body{
-    background-color: var(--border);
+    min-height: 100vh;
+    font-family: Gabarito, sans-serif;
+    color: var(--txt);
+    background-color: var(--green-accent);
+}
+
+h1{
+    font-family: "Bagel Fat One", sans-serif;
+    font-weight: 400;
+}
+
+header{
+    padding: 2% 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--bg);
+    h1{
+        font-size: 2rem;
+    }
+    nav ul{
+        display: flex;
+        gap: 1.5rem;
+        li{
+            list-style: none;
+            a{
+                color: var(--green);
+                text-decoration: none;
+                font-weight: 500;
+                &:hover{
+                    color: var(--bg);
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
 }
 
 main{
+    width: 92%;
+    max-width: 30rem;
+    margin: 4% auto;
     section{
+        padding: 8%;
         color: var(--txt);
-        padding: 2rem;
-        margin: 5% 32.5%;
-        background-color: var(--green);
+        background-color: var(--bg);
+        border: 3px solid var(--txt);
+        border-radius: 1.5rem;
 
-        border-radius: 2rem;
-        border-style: solid;
-        border-color: var(--txt);
-        border-width: 2px;
+        h1{
+            margin-bottom: 3%;
+            font-size: 1.8rem;
+            color: var(--green-accent);
+        }
+
         .user-container{
             display: flex;
-            margin: 5% 0;
-            padding: 3%;
-            color: var(--border);
-            border-radius: 60px;
-            border-top-left-radius: 0;
-            border-bottom-left-radius: 0;
-            margin-left: -7.5%;
-            background-color: var(--green-accent);
-            width: 65%;
             align-items: center;
-            font-size: 1.2rem;
+            margin: 8% 0;
+            padding: 3% 5%;
+            font-size: 1.1rem;
+            background-color: var(--green);
+            border: 2px solid var(--txt);
+            border-radius: 100px;
+
             img{
                 border-radius: 100%;
-                border-style: solid;
+                border: 3px solid var(--green-accent);
+                object-fit: cover;
             }
+
             .info-container{
                 margin-left: 5%;
+
+                p:first-child{
+                    font-family: "Bagel Fat One", sans-serif;
+                    font-weight: 400;
+                    color: var(--green-accent);
+                }
+                p:not(:first-child){
+                    font-size: 0.9rem;
+                }
             }
-        }
-        input[type="checkbox"]{
-            padding: 10rem;
         }
     }
 }
-.valid{
-    color: green;
-}
-.invalid{
-    color: red;
-}
-p.pavatar{  
-    margin:5% 0;
-}
-img:hover{
-    filter: invert(20%);
-}
-button{
-    margin: 1rem 0;
-    padding: 0.5rem 1rem ;
-    border-style: solid;
-    border-width: 2px;
-    border-radius: 10px;
-    color: var(--bg);
-    background-color: var(--green-accent);
-    border-color: var(--txt);
-}
+
 .input-container{
     display: flex;
     flex-direction: column;
-    input{
-        padding: 1.5%;
-    }
-    body{
-        background-color: red;
-    }
-}
 
-body {
-    font-family: Inter, sans-serif; color: #2B2B26;
-}
-.container-button{
-    display: flex;
-    justify-content: space-around;
-    > button{
-        font-size: 1.3rem;
-        padding:1rem 2rem;
-        &:hover{
-            box-shadow: 4px 4px 4px black;
+    label{
+        margin-bottom: 2%;
+        font-weight: 500;
+    }
+
+    input{
+        padding: 3%;
+        font-family: Gabarito, sans-serif;
+        font-size: 1rem;
+        background-color: #fff;
+        border: 2px solid var(--txt);
+        border-radius: 10px;
+
+        &:focus{
+            outline: none;
+            border-color: var(--green-accent);
+            box-shadow: 0 0 0 3px var(--green);
         }
     }
 }
 
-@media screen and (max-width: 700px){
-    main {
+.error-message{
+    margin-top: 2%;
+    min-height: 1.4rem;
+    font-size: 0.9rem;
+}
+
+.valid{
+    color: var(--green-accent);
+}
+
+.invalid{
+    color: var(--red-card);
+}
+
+p.pavatar{
+    margin: 6% 0 3% 0;
+    font-weight: 500;
+}
+
+.avatar-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+}
+
+.avatar{
+    margin-bottom: 2%;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid var(--txt);
+    border-radius: 100%;
+    transition: 0.2s ease;
+
+    &:hover{
+        transform: scale(1.1);
+    }
+}
+
+button{
+    padding: 3% 5%;
+    font-family: "Bagel Fat One", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--bg);
+    background-color: var(--green-accent);
+    border: 2px solid var(--txt);
+    border-radius: 10px;
+    cursor: pointer;
+
+    &:hover{
+        transform: translateY(-3px);
+        box-shadow: 0 4px 0 var(--txt);
+    }
+
+    &:active{
+        transform: translateY(0);
+        box-shadow: none;
+    }
+}
+
+form button{
+    width: 100%;
+    margin-top: 6%;
+}
+
+.container-button{
+    display: flex;
+    justify-content: space-between;
+    gap: 3%;
+
+    > button{
+        flex: 1;
+        padding: 8% 2%;
+        font-size: 1.1rem;
+        color: var(--green-accent);
+        background-color: var(--green);
+
+        &:hover{
+            color: var(--bg);
+            background-color: var(--green-accent);
+        }
+    }
+}
+
+@media screen and (max-width: 700px) {
+    heade {
+        h1{
+            font-size: 1.5rem;
+        }
+        nav ul{
+            gap: 1rem;
+        }
+    }
+    main{
+        width: 94%;
+        margin: 6% auto;
         section {
-            margin: 10% 5%;
-            .user-container{
-                margin-left: -11%;
-            }
+            padding: 6%;
+        }
+    }
+    .container-button{
+        flex-direction: column;
+        gap: 1rem;
+        > button {
+            padding: 5% 2%;
         }
     }
 }
