@@ -60,7 +60,6 @@
                     display: block;
                     width: 100%;
                     max-width: 100%;
-                    height: 20vh;
                     object-fit: cover;
                 }
                 .project-card{
@@ -97,4 +96,10 @@
             list-style: none;
         }
     }
+}
+
+.typing-text{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
 }

@@ -1,3 +1,5 @@
+console.log("[DEBUG]: burgerMenu.js executé")
+
 const svgBurger = `
   <path d="M4 7C4 6.44771 4.44772 6 5 6H24C24.5523 6 25 6.44771 25 7C25 7.55229 24.5523 8 24 8H5C4.44772 8 4 7.55229 4 7Z"/>
   <path d="M4 13.9998C4 13.4475 4.44772 12.9997 5 12.9997L16 13C16.5523 13 17 13.4477 17 14C17 14.5523 16.5523 15 16 15L5 14.9998C4.44772 14.9998 4 14.552 4 13.9998Z"/>
@@ -14,6 +16,9 @@ const maListe = document.querySelector('#navbar ul');
 const eltListe = document.querySelectorAll('#navbar ul .listeelt');
 const mainContent = document.querySelector("main")
 const footer = document.querySelector("footer")
+
+const hero1 = document.querySelector(".hero-name")
+const hero2 = document.querySelector(".hero-bas")
 let statuMenu = 0;
 
 if (menuBurger && maListe) {
@@ -22,12 +27,17 @@ if (menuBurger && maListe) {
       statuMenu = 1;
       maListe.style.fontSize = '16px';
       footer.style.bottom ='-35vh'
+      hero1.style.display = "none"
+      hero2.style.display = "none"
       eltListe.forEach(elt => {
         elt.style.width = '140%'
-        elt.style.borderWidth = '1px'
-        elt.style.margin = '5% 10%';
         elt.style.padding = "10px 0"
-        elt.style.borderBottomStyle = 'solid'
+        elt.style.margin = '5% 10%';
+        console.log(elt.textContent)
+        if (elt.textContent != "$ ls pages/"){
+          elt.style.borderBottomStyle = 'solid'
+        }
+        elt.style.borderWidth = '1px'
       });
       menuBurger.innerHTML = svgClose;
       mainContent.className = 'navactive';
@@ -36,6 +46,8 @@ if (menuBurger && maListe) {
       footer.style.bottom ='0vh'
       maListe.style.fontSize = '0';
       maListe.style.padding = '0'; 
+      hero1.style.display = "block"
+      hero2.style.display = "flex"
       eltListe.forEach(elt => {
         elt.style.margin = '0 0';
         elt.style.padding = "0 0"

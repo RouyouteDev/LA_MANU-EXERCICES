@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Shifoumi</h1>
+        <nav>
+            <ul>
+                <li><a href="./assets/docs/LAMANU_ProjetJS-B1-Shifumi-etudiant.pdf" target="_blank">Règles</a></li>
+                <li><a href="./assets/docs/LAMANU_ProjetJS-B1-Shifumi-etudiant.pdf" target="_blank">A Propos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="step1">
+            <section>
+                <h1>Bienvenue à la table</h1>
+                <p>Choisis ton nom et ton image de profil avant de t'asseoir.</p>
+                <div class="user-container">
+                    <img class="avatarpreview" src="./assets/imgs/icons/carreau.svg">
+                    <div class="info-container">
+                        <p id="display-pseudo">Ton pseudo</p>
+                        <p>Aperçu</p>
+                    </div>
+                </div>
+                <form>
+                    <div class="input-container">
+                        <label for="pseudo">Pseudo:</label>
+                        <input type="text" name="pseudo" id="pseudo" required>
+                        <p class="error-message"></p>
+                    </div>
+                    <p class="pavatar">Avatar:</p>
+                    <div class="avatar-container">
+                        <img src="./assets/imgs/icons/carreau.svg" alt="carreau" class="avatar">
+                        <img src="./assets/imgs/icons/coeur.svg" alt="cœur" class="avatar">
+                        <img src="./assets/imgs/icons/pique.svg" alt="pique" class="avatar">
+                        <img src="./assets/imgs/icons/etoile.svg" alt="étoile" class="avatar">
+                        <img src="./assets/imgs/icons/lune.svg" alt="lune" class="avatar">
+                        <img src="./assets/imgs/icons/triangle.svg" alt="triangle" class="avatar">
+                    </div>
+                    <button>Valider</button>
+                </form>
+            </section>
+        </div>
+        <div class="step2">
+            <section>
+                <div class="user-container">
+                    <img class="avatarpreview2" src="./assets/imgs/icons/carreau.svg">
+                    <div class="info-container">
+                        <p id="display-pseudo2">Ton pseudo</p>
+                        <p class="score">Score: 0</p>
+                        <p class="round">Round: 0</p>
+                    </div>
+                </div>
+                <div class="container-button">
+                    <button class="play-button" value="0">papier</button>
+                    <button class="play-button" value="1">pierre</button>
+                    <button class="play-button" value="2">ciseaux</button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="./assets/js/shifoumi.js"></script>
+    <script src="./assets/js/mainmenu.js"></script>
+</body>
+</html> 
