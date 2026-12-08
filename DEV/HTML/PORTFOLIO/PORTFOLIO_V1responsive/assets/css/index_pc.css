@@ -1,5 +1,5 @@
 @media screen and (min-width: 700px){
-    header{
+    /* header{
         padding: 1%;
         display: flex;
         flex-wrap: nowrap;
@@ -11,7 +11,7 @@
         svg#burgerMenu{
             height: 6vh;
         }
-    }
+    } */
     nav{
         width: 60%;
         ul{

@@ -93,3 +93,9 @@
         }
     }
 }
+
+.typing-text{
+    span{
+        display: none !important;
+    }
+}

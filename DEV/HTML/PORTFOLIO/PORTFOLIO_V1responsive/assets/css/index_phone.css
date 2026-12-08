@@ -1,5 +1,5 @@
 @media screen and (max-width: 700px) {
-    header{
+    /* header{
         padding: 2.5%;
         display: flex;
         flex-wrap: nowrap;
@@ -11,7 +11,7 @@
         svg#burgerMenu{
             height: 6vh;
         }
-    }
+    } */
     nav{
         width: 60%;
         ul{
@@ -103,11 +103,8 @@
             margin-right: 15px;
         }
         .hero-name {
-            font-size: 32vw;
+            font-size: 20vw;
             margin-top: 10px;
-        }
-        .hero-name span {
-            display: block;
         }
         .hero-bas {
             margin-top: 25px;
