@@ -1,0 +1,78 @@
+header{
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 25vh;
+}
+
+hr{
+    width: 15vw;
+    height: 2px;
+    background-color: #9657C8;
+    border: none;
+    opacity: 1;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+    flex-direction: column;
+}
+
+img{
+    width: 25%;
+}
+
+img:hover{
+    cursor: pointer
+}
+
+.duck{
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.puissance{
+    height: 25%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button.active{
+    background-color: #9657C8;
+    border-radius: 5px;
+    border: 2px solid #9657C8;
+    padding: 10px;
+    color: #FFF;
+    font-weight: bold;
+}
+button.active:hover{
+    background-color: #FFF;
+    border: 2px solid #9657C8;
+    color: #9657C8;
+}
+button.inactive{
+    background-color: #9557c84d;
+    border-radius: 5px;
+    border: 2px solid #9557c84d;
+    padding: 10px;
+    cursor: not-allowed;
+    color: #FFF;
+    font-weight: bold;
+}
+.price{
+    padding: 0;
+    margin: 0;
+}
+.points, .power-value{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #9657C8;
+}
