@@ -1,49 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+html{
+    color: white;
+    background-color: black;
+    font-family: "Archivo Black", sans-serif;
+}
+
 header{
     padding: 2%;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    height: 25vh;
-}
-
-hr{
-    width: 15vw;
-    height: 2px;
-    background-color: #9657C8;
-    border: none;
-    opacity: 1;
+    border-bottom: solid #9657C8;
+    margin-bottom: 2%;
+    img{
+        width: 3.5%;
+    }
 }
 
 main{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 75vh;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    section.game{
+        text-align: center;
+    }
+    section.menu{
+        div{
+            margin-bottom: 4rem;
+        }
+    }
 }
+
 
 img{
-    width: 25%;
+    width: 45%;
 }
-
 img:hover{
     cursor: pointer
 }
+img:active{
+    transition: 0.25s;
+    scale: 1.2;
+}
 
-.duck{
-    height: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-.puissance{
-    height: 25%;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    justify-content: center;
-}
 
 button.active{
     background-color: #9657C8;
@@ -67,11 +70,7 @@ button.inactive{
     color: #FFF;
     font-weight: bold;
 }
-.price{
-    padding: 0;
-    margin: 0;
-}
-.points, .power-value{
+.values{
     font-size: 1.5rem;
     font-weight: bold;
     color: #9657C8;

@@ -4,31 +4,38 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="./assets/css/style.css">
-        <title>Duck Clicker</title>
+        <title>Slime Clicker</title>
     </head>
     <body>
         <header>
-            <h1>Duck Clicker by LaManu</h1>
-            <hr />
-            <p>
-                Pour jouer il suffit tout simplement de cliquer sur le canard !
-            </p>
-            <p>
-                Avec l'améliorations vous pouvez augmenter votre force de clic
-            </p>
-            <p>Vos cannetons actuelle : <span class="points"></span></p>
+            <h1>Slime Clicker by LaManu</h1>
+            <img src="./assets/img/sucess.svg" alt="Logo du jeu">
         </header>
         <main>
-            <div class="duck">
-                <img src="assets/img/canard.png" alt="Canard à cliquer" />
-            </div>
-            <div class="power">
-                <p>Puissance actuelle : <span class="power-value"></span></p>
-                <button>
-                    Augmenter la puissance
-                    <p class="price"></p>
-                </button>
-            </div>
+            <section class="game">
+                <img src="./assets/img/firstform.png" alt="Canard à cliquer" id="clickable-thing" />
+                <p>Cliquez sur slime pour le carresser</p>
+                <p><span class="points values"></span> Caresses</p>
+            </section>
+            <section class="menu">
+
+                <div class="stats">
+                    <h2>Statistiques</h2>
+                    <p>Puissance : <span class="power-value values"></span></p>
+                    <p>Puissance AFK : <span class="afkpower-value values"></span></p>
+                    <p>Chance : <span class="values">1/<span class="luck-value"></span></span></p>
+                </div>
+
+                <span class="separator"></span>
+
+                <div class="shop-item">
+                    <h2>Boutique</h2>
+                    <button class="btn-stats" value="10" data-btntype="power">Augmenter la puissance (10)</button>
+                    <button class="btn-stats" value="150" data-btntype="afkforce">Augmenter la force afk (150)</button>
+                    <button class="btn-stats" value="1500" data-btntype="luck">Augmenter la chance (1500)</button>
+                </div>
+            </section>
+            <audio controls id="audio" src="./assets/sounds/burstnoe.ogg" style="display: none;"></audio>
         </main>
         <script src="./assets/js/script.js"></script>
     </body>
